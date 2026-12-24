@@ -1,0 +1,2 @@
+# BariumChunkOptimizer
+Minecraft Optimization Mode
