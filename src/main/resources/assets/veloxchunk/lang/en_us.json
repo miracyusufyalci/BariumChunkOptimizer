@@ -1,0 +1,9 @@
+{
+  "veloxchunk.title": "VeloxChunk",
+  "veloxchunk.option.max_distance": "Maximum Chunk Limit",
+  "veloxchunk.option.lod_rings": "LOD Ring Radii",
+  "veloxchunk.option.memory_pool": "DirectByteBuffer Memory Pool",
+  "veloxchunk.option.gc_guard": "GC Pause Guard",
+  "veloxchunk.option.adaptive_throttle": "Heavy Mod Load Balancer",
+  "veloxchunk.status.active": "VeloxChunk active — 256 chunk LOD ready"
+}

@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.veloxchunk.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "plugin": "dev.veloxchunk.mixin.VeloxMixinPlugin",
+  "client": [
+    "GameOptionsMixin",
+    "WorldRendererMixin",
+    "ClientTickGuardMixin",
+    "LightClientStartupMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "maxRenderDistance": 256,
+  "activeRenderDistance": 128,
+  "lodFullRadius": 16,
+  "lodReducedRadius": 44,
+  "lodImpostorRadius": 96,
+  "enableAsyncChunkMeshing": true,
+  "workerThreads": 4,
+  "fovPriorityBoost": true,
+  "enableMemorySlabPool": true,
+  "enablePalettedCompression": true,
+  "memoryBudgetMb": 512,
+  "gcPauseGuard": true,
+  "targetFps": 60,
+  "adaptiveTickThrottle": true,
+  "particleAndEntityGuard": true,
+  "lightClientStartup": true
+}

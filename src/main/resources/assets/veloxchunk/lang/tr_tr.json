@@ -1,0 +1,9 @@
+{
+  "veloxchunk.title": "VeloxChunk",
+  "veloxchunk.option.max_distance": "Maksimum Chunk Sınırı",
+  "veloxchunk.option.lod_rings": "LOD Halka Yarıçapları",
+  "veloxchunk.option.memory_pool": "DirectByteBuffer Bellek Havuzu",
+  "veloxchunk.option.gc_guard": "GC Takılma Koruması",
+  "veloxchunk.option.adaptive_throttle": "Ağır Mod Yük Dengeleyici",
+  "veloxchunk.status.active": "VeloxChunk aktif — 256 chunk LOD hazır"
+}

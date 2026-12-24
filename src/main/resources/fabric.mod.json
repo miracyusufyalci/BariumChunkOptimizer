@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "veloxchunk",
+  "version": "${version}",
+  "name": "VeloxChunk",
+  "description": "Çoklu sürüm uyumlu Fabric optimizasyon modu (1.16.5 – 26.3): 256 chunk LOD desteği, bellek havuzu, hafif istemci açılışı ve ağır mod senkronizasyonu.",
+  "authors": [
+    "VeloxChunk Ekibi"
+  ],
+  "contact": {
+    "homepage": "https://fabricmc.net"
+  },
+  "license": "Apache-2.0",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.veloxchunk.VeloxChunkClient"
+    ]
+  },
+  "mixins": [
+    "veloxchunk.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": ">=1.16.5 <=26.3.x",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "sodium": "*",
+    "iris": "*",
+    "lithium": "*",
+    "create": "*",
+    "ferritecore": "*",
+    "immediatelyfast": "*"
+  },
+  "custom": {
+    "veloxchunk": {
+      "maxRenderDistance": 256,
+      "defaultTargetFps": 60,
+      "declaredRange": ">=1.16.5 <=26.3.x",
+      "mappings": "mojang-official"
+    }
+  }
+}
